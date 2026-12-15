@@ -75,8 +75,11 @@ class Row:
         ax.add_patch(Circle((0, 0), 0.09, color="#222222", zorder=6))
         self.arc = ax.add_patch(Arc((0, 0), 0.9, 0.9, theta1=0, theta2=1, color=c, lw=2, zorder=6))
         position = "supine" if muscle == "Quadriceps" else "prone"
-        move = "extension" if muscle == "Quadriceps" else "flexion"
-        ax.text(-3.0, 1.72, f"{muscle} - knee {move}, {position}", fontsize=11, weight="bold", color=c, va="top")
+        if MODE == "Eccentric":                                  # the machine moves the leg, the muscle resists
+            move = "resists knee flexion" if muscle == "Quadriceps" else "resists knee extension"
+        else:
+            move = "knee extension" if muscle == "Quadriceps" else "knee flexion"
+        ax.text(-3.0, 1.72, f"{muscle} - {move}, {position}", fontsize=11, weight="bold", color=c, va="top")
         self.angle = ax.text(-3.0, 1.4, "", fontsize=11, va="top")
         self.phase = ax.text(-3.0, 1.12, "", fontsize=10, va="top")
 
