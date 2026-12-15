@@ -1,0 +1,5 @@
+﻿leg,mode,mean peak torque (Nm),largest error (Nm),at angle (°),largest error (% of peak),error at the peak (Nm),error at the peak (% of peak)
+Right,Concentric,92.853,6.668,100.0,7.181,1.911,2.058
+Right,Eccentric,122.16,6.668,100.0,5.458,1.877,1.537
+Left,Concentric,103.3,6.668,100.1,6.455,1.526,1.478
+Left,Eccentric,132.839,6.668,100.1,5.02,1.304,0.981
