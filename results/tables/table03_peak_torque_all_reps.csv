@@ -1,9 +1,9 @@
-﻿leg,muscle,mode,rep 1,rep 2,rep 3,rep 4,rep 5,rep 6,best of 1-2 / lowest of 3-5 (%),rep 6 / best rep (%)
-Right,Quadriceps,Concentric,83.3,131.3,210.0,193.2,172.2,15.0,76.249,7.143
-Right,Quadriceps,Eccentric,149.3,110.7,230.3,247.5,239.7,27.8,64.828,11.232
-Left,Quadriceps,Concentric,136.5,118.5,195.8,222.0,214.5,10.5,69.714,4.73
-Left,Quadriceps,Eccentric,127.5,144.0,246.5,210.8,275.7,26.7,68.311,9.684
-Right,Hamstrings,Concentric,54.0,66.0,85.2,93.8,99.8,5.3,77.465,5.311
-Right,Hamstrings,Eccentric,75.0,66.0,123.5,115.5,127.5,22.2,64.935,17.412
-Left,Hamstrings,Concentric,65.7,79.5,106.2,102.0,103.2,8.0,77.941,7.533
-Left,Hamstrings,Eccentric,69.5,74.7,135.0,135.0,128.7,12.5,58.042,9.259
+﻿leg,muscle,mode,rep 1,rep 2,rep 3,rep 4,rep 5,rep 6,rep 1 (% of mean 3-5),rep 2 (% of mean 3-5),rep 6 (% of mean 3-5)
+Right,Quadriceps,Concentric,83.3,131.3,210.0,193.2,172.2,15.0,43.431,68.457,7.821
+Right,Quadriceps,Eccentric,149.3,110.7,230.3,247.5,239.7,27.8,62.425,46.286,11.624
+Left,Quadriceps,Concentric,136.5,118.5,195.8,222.0,214.5,10.5,64.764,56.223,4.982
+Left,Quadriceps,Eccentric,127.5,144.0,246.5,210.8,275.7,26.7,52.183,58.936,10.928
+Right,Hamstrings,Concentric,54.0,66.0,85.2,93.8,99.8,5.3,58.106,71.019,5.703
+Right,Hamstrings,Eccentric,75.0,66.0,123.5,115.5,127.5,22.2,61.392,54.025,18.172
+Left,Hamstrings,Concentric,65.7,79.5,106.2,102.0,103.2,8.0,63.295,76.59,7.707
+Left,Hamstrings,Eccentric,69.5,74.7,135.0,135.0,128.7,12.5,52.295,56.208,9.406

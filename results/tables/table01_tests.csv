@@ -1,4 +1,4 @@
-﻿file,time of test,leg,muscle,mode,Joint-Side,Joint,reps,duration (s),max torque (Nm)
+﻿file,time of test,leg,muscle,mode,Joint-Side,Joint,reps set on machine,duration (s),max torque (Nm)
 26120415.151,15:15,Right,Quadriceps,Familiarization,0,0,15,47.36,177.0
 26120415.171,15:17,Right,Quadriceps,Concentric,0,0,6,14.85,210.0
 26120415.183,15:18,Right,Quadriceps,Eccentric,0,0,6,14.58,247.5
