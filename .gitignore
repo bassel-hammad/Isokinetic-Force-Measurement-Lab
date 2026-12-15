@@ -1,0 +1,18 @@
+# Measurement data (kept local, never push)
+Isokentic Data/
+2612041*
+
+# Virtual environment
+.venv/
+venv/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor / tooling / OS
+.vscode/
+.github/modernize/
+.DS_Store
+Thumbs.db
