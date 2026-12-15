@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,rep with best peak,peak torque (Nm) BEST,peak torque (Nm) MEAN,peak torque (Nm/kg) BEST,peak torque (Nm/kg) MEAN,work (J) BEST,work (J) MEAN,mean power (W) BEST,mean power (W) MEAN
+Right,Quadriceps,Concentric,3,209.951,191.697,2.856,2.608,193.549,184.121,135.824,129.208
+Right,Quadriceps,Eccentric,4,247.255,238.999,3.364,3.252,225.938,211.06,159.674,148.821
+Left,Quadriceps,Concentric,4,221.884,210.632,3.019,2.866,214.244,208.347,152.487,148.458
+Left,Quadriceps,Eccentric,5,275.38,243.947,3.747,3.319,235.884,212.929,163.241,147.678
+Right,Hamstrings,Concentric,5,99.696,92.853,1.356,1.263,126.875,118.78,73.55,68.858
+Right,Hamstrings,Eccentric,5,127.536,122.16,1.735,1.662,165.723,160.635,94.161,91.352
+Left,Hamstrings,Concentric,3,106.04,103.3,1.443,1.405,140.65,131.188,79.463,74.184
+Left,Hamstrings,Eccentric,3,135.031,132.839,1.837,1.807,181.37,175.732,103.937,100.424

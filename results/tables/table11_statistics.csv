@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,peak torque mean (Nm),peak torque SD (Nm),peak torque CV (%),peak torque mean (Nm/kg),peak torque SD (Nm/kg),work mean (J),work SD (J),work CV (%)
+Right,Quadriceps,Concentric,191.697,18.987,9.905,2.608,0.258,184.121,16.151,8.772
+Right,Quadriceps,Eccentric,238.999,8.485,3.55,3.252,0.115,211.06,14.303,6.777
+Left,Quadriceps,Concentric,210.632,13.477,6.398,2.866,0.183,208.347,8.474,4.067
+Left,Quadriceps,Eccentric,243.947,32.619,13.371,3.319,0.444,212.929,19.898,9.345
+Right,Hamstrings,Concentric,92.853,7.289,7.85,1.263,0.099,118.78,7.011,5.903
+Right,Hamstrings,Eccentric,122.16,6.082,4.979,1.662,0.083,160.635,6.582,4.098
+Left,Hamstrings,Concentric,103.3,2.381,2.305,1.405,0.032,131.188,8.283,6.314
+Left,Hamstrings,Eccentric,132.839,3.688,2.776,1.807,0.05,175.732,4.888,2.782

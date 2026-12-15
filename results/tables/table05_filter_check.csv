@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,peak raw (Nm),peak smoothed (Nm),largest change in a rep (Nm)
+Right,Quadriceps,Concentric,210.0,209.951,0.147
+Right,Quadriceps,Eccentric,247.5,247.255,0.26
+Left,Quadriceps,Concentric,222.0,221.884,0.184
+Left,Quadriceps,Eccentric,275.7,275.38,0.542
+Right,Hamstrings,Concentric,99.8,99.696,0.125
+Right,Hamstrings,Eccentric,127.5,127.536,0.116
+Left,Hamstrings,Concentric,106.2,106.04,1.083
+Left,Hamstrings,Eccentric,135.0,135.031,0.118

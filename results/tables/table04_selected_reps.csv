@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,reps found,reps used,mean duration (s),mean range (°)
+Right,Quadriceps,Concentric,6,3,1.425,85.1
+Right,Quadriceps,Eccentric,6,3,1.418,85.1
+Left,Quadriceps,Concentric,6,3,1.403,84.9
+Left,Quadriceps,Eccentric,6,3,1.442,85.167
+Right,Hamstrings,Concentric,6,3,1.725,104.9
+Right,Hamstrings,Eccentric,6,3,1.758,105.167
+Left,Hamstrings,Concentric,6,3,1.768,105.233
+Left,Hamstrings,Eccentric,6,3,1.75,105.2

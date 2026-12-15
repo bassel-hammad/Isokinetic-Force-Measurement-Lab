@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,mean correction (Nm),largest correction (Nm),peak corrected (Nm),peak not corrected (Nm),difference (Nm),difference (% of peak),leg horizontal at (°)
+Right,Quadriceps,Concentric,14.36,22.2,191.8,183.7,8.1,4.223,0.543
+Right,Quadriceps,Eccentric,14.327,22.3,239.167,234.167,5.0,2.091,0.507
+Left,Quadriceps,Concentric,14.394,22.2,210.767,200.433,10.333,4.903,0.485
+Left,Quadriceps,Eccentric,14.331,22.3,244.333,235.433,8.9,3.643,0.469
+Right,Hamstrings,Concentric,13.538,19.2,92.933,74.2,18.733,20.158,20.056
+Right,Hamstrings,Eccentric,13.527,19.2,122.167,103.933,18.233,14.925,20.079
+Left,Hamstrings,Concentric,13.543,19.2,103.8,84.933,18.867,18.176,19.952
+Left,Hamstrings,Eccentric,13.531,19.2,132.9,113.833,19.067,14.347,19.971

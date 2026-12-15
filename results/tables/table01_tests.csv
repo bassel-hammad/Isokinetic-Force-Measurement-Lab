@@ -1,0 +1,13 @@
+﻿file,time of test,leg,muscle,mode,Joint-Side,Joint,reps,duration (s),max torque (Nm)
+26120415.151,15:15,Right,Quadriceps,Familiarization,0,0,15,47.36,177.0
+26120415.171,15:17,Right,Quadriceps,Concentric,0,0,6,14.85,210.0
+26120415.183,15:18,Right,Quadriceps,Eccentric,0,0,6,14.58,247.5
+26120415.332,15:33,Left,Quadriceps,Familiarization,1,0,15,47.06,111.5
+26120415.352,15:35,Left,Quadriceps,Concentric,1,0,6,14.555,222.0
+26120415.364,15:36,Left,Quadriceps,Eccentric,1,0,6,14.845,275.7
+26120415.473,15:47,Right,Hamstrings,Familiarization,1,2,15,56.91,69.0
+26120415.493,15:49,Right,Hamstrings,Concentric,1,2,6,17.76,99.8
+26120415.510,15:51,Right,Hamstrings,Eccentric,1,2,6,17.63,127.5
+26120415.574,15:57,Left,Hamstrings,Familiarization,0,2,15,57.68,70.5
+26120415.594,15:59,Left,Hamstrings,Concentric,0,2,6,17.92,106.2
+26120416.011,16:01,Left,Hamstrings,Eccentric,0,2,6,17.56,135.0

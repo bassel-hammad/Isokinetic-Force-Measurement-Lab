@@ -1,0 +1,9 @@
+﻿leg,muscle,label,mean torque x speed (W),mode from the data,check
+Right,Quadriceps,Concentric,84.987,Concentric,pass
+Right,Quadriceps,Eccentric,-100.155,Eccentric,pass
+Left,Quadriceps,Concentric,99.737,Concentric,pass
+Left,Quadriceps,Eccentric,-107.623,Eccentric,pass
+Right,Hamstrings,Concentric,46.479,Concentric,pass
+Right,Hamstrings,Eccentric,-63.229,Eccentric,pass
+Left,Hamstrings,Concentric,53.667,Concentric,pass
+Left,Hamstrings,Eccentric,-68.741,Eccentric,pass

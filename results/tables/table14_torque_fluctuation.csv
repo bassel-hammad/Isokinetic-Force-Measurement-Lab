@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,"strongest frequency, 8-20 Hz (Hz)",amplitude there (Nm),lowest in a rep (Hz),highest in a rep (Hz)
+Right,Quadriceps,Concentric,11.3,0.51,8.3,11.5
+Right,Quadriceps,Eccentric,11.4,3.246,11.1,11.8
+Left,Quadriceps,Concentric,12.0,1.58,11.4,12.4
+Left,Quadriceps,Eccentric,11.5,5.417,11.3,11.8
+Right,Hamstrings,Concentric,10.2,0.232,8.9,11.2
+Right,Hamstrings,Eccentric,10.6,0.896,9.9,10.7
+Left,Hamstrings,Concentric,10.1,0.349,9.2,10.1
+Left,Hamstrings,Eccentric,11.0,0.499,10.8,11.8

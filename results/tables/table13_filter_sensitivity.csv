@@ -1,0 +1,9 @@
+﻿leg,muscle,mode,10 Hz,15 Hz,20 Hz,unfiltered,10 Hz vs unfiltered (%),20 Hz vs unfiltered (%)
+Right,Quadriceps,Concentric,191.574,191.692,191.697,191.8,-0.118,-0.054
+Right,Quadriceps,Eccentric,236.724,238.641,238.999,239.167,-1.021,-0.07
+Left,Quadriceps,Concentric,210.465,210.573,210.632,210.767,-0.143,-0.064
+Left,Quadriceps,Eccentric,239.537,243.127,243.947,244.333,-1.963,-0.158
+Right,Hamstrings,Concentric,92.567,92.729,92.853,92.933,-0.395,-0.086
+Right,Hamstrings,Eccentric,121.84,122.082,122.16,122.167,-0.268,-0.006
+Left,Hamstrings,Concentric,102.955,103.051,103.3,103.8,-0.815,-0.482
+Left,Hamstrings,Eccentric,132.467,132.748,132.839,132.9,-0.326,-0.046

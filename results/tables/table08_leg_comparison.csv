@@ -1,0 +1,13 @@
+﻿muscle,mode,parameter,right,left,difference (%)
+Quadriceps,Concentric,peak torque (Nm),191.697,210.632,8.99
+Quadriceps,Concentric,work (J),184.121,208.347,11.627
+Quadriceps,Concentric,mean power (W),129.208,148.458,12.967
+Quadriceps,Eccentric,peak torque (Nm),238.999,243.947,2.028
+Quadriceps,Eccentric,work (J),211.06,212.929,0.878
+Quadriceps,Eccentric,mean power (W),148.821,147.678,-0.768
+Hamstrings,Concentric,peak torque (Nm),92.853,103.3,10.113
+Hamstrings,Concentric,work (J),118.78,131.188,9.458
+Hamstrings,Concentric,mean power (W),68.858,74.184,7.18
+Hamstrings,Eccentric,peak torque (Nm),122.16,132.839,8.039
+Hamstrings,Eccentric,work (J),160.635,175.732,8.591
+Hamstrings,Eccentric,mean power (W),91.352,100.424,9.033

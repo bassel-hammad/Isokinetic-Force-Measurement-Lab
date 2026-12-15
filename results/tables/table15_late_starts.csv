@@ -1,0 +1,13 @@
+﻿leg,muscle,rep,torque at start (Nm),time to 50 % of peak (s),peak torque (Nm),work (J),mean power (W)
+Right,Quadriceps,3,-0.997,0.235,209.951,165.473,116.121
+Right,Quadriceps,4,-1.061,0.1,193.088,193.342,135.679
+Right,Quadriceps,5,150.545,0.0,172.053,193.549,135.824
+Left,Quadriceps,3,62.313,0.035,195.696,198.636,141.883
+Left,Quadriceps,4,86.013,0.03,221.884,212.16,151.003
+Left,Quadriceps,5,50.777,0.045,214.316,214.244,152.487
+Right,Hamstrings,3,2.429,0.195,85.188,114.849,66.579
+Right,Hamstrings,4,-4.175,0.16,93.675,114.615,66.444
+Right,Hamstrings,5,11.707,0.035,99.696,126.875,73.55
+Left,Hamstrings,3,-2.725,0.19,106.04,127.668,72.129
+Left,Hamstrings,4,-9.353,0.195,101.742,125.246,70.961
+Left,Hamstrings,5,74.732,0.0,102.117,140.65,79.463
